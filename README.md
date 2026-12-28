@@ -1,7 +1,7 @@
 # Huan Francischinelli
 **Passionate and versatile Software Engineer with years of experience delivering impactful solutions across various domains.**
 
-<div align="center" >
+<!-- <div align="center" >
   <img align="center" alt="Huan-Python" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg">
   <img align="center" alt="Huan-Flask" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg">
   <img align="center" alt="Huan-Js" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-plain.svg">
@@ -18,8 +18,8 @@
 <div align="center">
   <a href="mailto:huan.francischinelli@gmail.com"><img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" /></a>
   <a href="https://linkedin.com/in/huanfrancischinelli"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <!-- <a href="https://instagram.com/huan.francischinelli"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a> -->
-</div>
+  <!-- <a href="https://instagram.com/huan.francischinelli"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+</div> -->
 
 ### 🐍 Contributions
 <picture>
